@@ -1,6 +1,6 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# 
+#
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "async-request-response-api", "async-request-response-api", "{412DFF76-1D36-45D0-BC2B-3A637D987EBE}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "request-response-api", "request-response-api\request-response-api.csproj", "{82C21DDE-9B13-4906-B228-B9E7BB662921}"
@@ -71,6 +71,10 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "api-logging-channels.LoadTests", "api-logging-channels.LoadTests\api-logging-channels.LoadTests.csproj", "{A5C10683-DA17-454F-ACD2-6702F7234D28}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "api-logging-channels.Benchmarks", "api-logging-channels.Benchmarks\api-logging-channels.Benchmarks.csproj", "{32FE09F2-5B95-474D-97A2-BCD7B6D42EE4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "cache", "cache", "{7CCFED7A-2584-410F-AB95-5C6CFE06C4BD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Cache.Api", "Cache.Api\Cache.Api.csproj", "{01375487-F902-4CBE-BABB-CC94E55DDF1B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -334,6 +338,18 @@ Global
 		{32FE09F2-5B95-474D-97A2-BCD7B6D42EE4}.Release|x64.Build.0 = Release|Any CPU
 		{32FE09F2-5B95-474D-97A2-BCD7B6D42EE4}.Release|x86.ActiveCfg = Release|Any CPU
 		{32FE09F2-5B95-474D-97A2-BCD7B6D42EE4}.Release|x86.Build.0 = Release|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Debug|x64.Build.0 = Debug|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Debug|x86.Build.0 = Debug|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Release|x64.ActiveCfg = Release|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Release|x64.Build.0 = Release|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Release|x86.ActiveCfg = Release|Any CPU
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -359,5 +375,6 @@ Global
 		{525DA8BB-B0DB-432B-B252-EB05B5138A6C} = {840E21D2-D698-4B53-BB8D-1FDACE157606}
 		{A5C10683-DA17-454F-ACD2-6702F7234D28} = {840E21D2-D698-4B53-BB8D-1FDACE157606}
 		{32FE09F2-5B95-474D-97A2-BCD7B6D42EE4} = {840E21D2-D698-4B53-BB8D-1FDACE157606}
+		{01375487-F902-4CBE-BABB-CC94E55DDF1B} = {7CCFED7A-2584-410F-AB95-5C6CFE06C4BD}
 	EndGlobalSection
 EndGlobal

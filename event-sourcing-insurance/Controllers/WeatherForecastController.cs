@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace middlewares.Controllers;
+namespace event_sourcing_insurance.Controllers;
 
 [ApiController]
 [Route("[controller]")]

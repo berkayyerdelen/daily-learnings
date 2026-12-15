@@ -1,0 +1,6 @@
+@event_sourcing_insurance_HostAddress = http://localhost:5220
+
+GET {{event_sourcing_insurance_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

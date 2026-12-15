@@ -1,22 +1,28 @@
 namespace middlewares.middlewares;
 
-public class WeatherForCastMiddleware(RequestDelegate next, RequestCounter requestCounter)
+public class WeatherForCastMiddleware(RequestDelegate next)
 {
     public async Task InvokeAsync(HttpContext context)
     {
-        var currentCounter = requestCounter.Increment();
+        // 30 KB üzeri içerik geçici dosyaya taşınabilir.
+        // Maksimum buffer limiti: 15 MB.
+        context.Request.EnableBuffering(
+            bufferThreshold: 30 * 1024,
+            bufferLimit: 15 * 1024 * 1024);
 
-        var value = context.Request.Headers["x-key"];
+        using var reader = new StreamReader(
+            context.Request.Body,
+            leaveOpen: true);
 
-        if (string.IsNullOrWhiteSpace(value))
-        {
-            context.Response.StatusCode = StatusCodes.Status400BadRequest;
-            context.Response.Headers.TryAdd("x-key", currentCounter.ToString());
-            await context.Response.WriteAsync(
-                $"Missing x-key header, request count: {currentCounter}");
+        var body = await reader.ReadToEndAsync();
 
-            return;
-        }
+        Console.WriteLine($"Body length: {body.Length}");
+        Console.WriteLine($"Body stream type: {context.Request.Body.GetType().Name}");
+        Console.WriteLine($"Can seek: {context.Request.Body.CanSeek}");
+        Console.WriteLine($"ASPNETCORE_TEMP: {Environment.GetEnvironmentVariable("ASPNETCORE_TEMP")}");
+        Console.WriteLine($"System Temp: {Path.GetTempPath()}");
+        // Controller'ın body'yi yeniden okuyabilmesi için.
+        context.Request.Body.Position = 0;
 
         await next(context);
     }
